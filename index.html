@@ -1,296 +1,632 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prakhar Chandrakar | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prakhar Chandrakar, AI engineer</title>
+<meta name="description" content="Prakhar Chandrakar builds AI assistants for real businesses: the agent, the tools it calls, and the checks that keep it right. AI engineer in Bhilai, India.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prakhar Chandrakar, AI engineer">
+<meta property="og:description" content="I build AI assistants for real businesses: the agent, the tools it calls, and the checks that keep it right.">
+<meta property="og:url" content="https://prakhar383.github.io/My-portfolio/">
+<meta property="og:image" content="https://prakhar383.github.io/My-portfolio/prakhar-portrait.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Background Elements -->
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
+<a class="skip" href="#work">Skip to the work</a>
 
-    <nav>
-        <div class="nav-content">
-            <div class="logo">PC.</div>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
+<div class="glow" aria-hidden="true"><i class="glow-a"></i><i class="glow-b"></i></div>
+
+<!-- Thin bar that appears after the opening screen: where you are in the story -->
+<header class="strip" id="strip">
+  <a class="strip-name" href="#top">Prakhar Chandrakar</a>
+  <nav class="strip-nav" aria-label="Steps">
+    <ol class="strip-steps">
+      <li><a href="#s-njdp" data-seg="0"><span>Ava</span></a></li>
+      <li><a href="#s-now" data-seg="1"><span>Now</span></a></li>
+      <li><a href="#s-dash" data-seg="2"><span>Dashboards</span></a></li>
+      <li><a href="#s-empowrd" data-seg="3"><span>Empowrd</span></a></li>
+      <li><a href="#s-first" data-seg="4"><span>First projects</span></a></li>
+      <li><a href="#s-iiit" data-seg="5"><span>IIIT</span></a></li>
+      <li><a href="#s-btech" data-seg="6"><span>B.Tech</span></a></li>
+    </ol>
+  </nav>
+  <p class="strip-label" id="strip-label">The work so far</p>
+  <a class="strip-contact" href="#contact">Contact</a>
+</header>
+
+<main>
+
+  <!-- ============ OPENING SCREEN ============ -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="hero-portrait">
+      <img src="prakhar-portrait.webp" width="720" height="1100" alt="Portrait of Prakhar Chandrakar, smiling, in a striped shirt" fetchpriority="high">
+    </div>
+
+    <div class="hero-main">
+      <h1 class="hero-name"><span>Prakhar</span> <span>Chandrakar</span></h1>
+      <p class="hero-role">AI Associate Engineer</p>
+      <p class="hero-lede">I build AI assistants for real businesses: the agent, the tools it calls, and the checks that keep it right.</p>
+      <p class="hero-where">Bhilai, India. Open to remote work and relocation. <a class="hero-cv" href="resume.pdf" download="Prakhar_Chandrakar_Resume.pdf">Download résumé (PDF)</a></p>
+
+      <div class="router">
+        <p class="router-q" id="router-q">What brings you here?</p>
+        <div class="router-btns" role="group" aria-labelledby="router-q">
+          <button type="button" data-route="hire">I'm hiring</button>
+          <button type="button" data-route="build">I need something built</button>
+          <button type="button" data-route="look">Just looking around</button>
         </div>
-    </nav>
+        <p class="router-out" id="router-out" aria-live="polite"></p>
+      </div>
+    </div>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero reveal" style="height: 85vh; padding-top: 10vh; border-bottom: 1px solid var(--glass-border);">
-            <div class="hero-content">
-                <div class="hero-title-container">
-                    <h2 class="hero-intro">Hii I am</h2>
-                    <h1 class="glitch hero-name">Prakhar Chandrakar</h1>
-                </div>
-                <div class="socials-row hero-socials" style="margin: 0; position: relative; z-index: 50;">
-                    <a href="https://www.linkedin.com/in/prakhar-chandrakar-2405b93b3" target="_blank" aria-label="LinkedIn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    </a>
-                    <a href="https://github.com/prakhar383" target="_blank" aria-label="GitHub">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    </a>
-                </div>
+    <!-- Skills ride in from the left, go through the LLM, and come out as tokens -->
+    <div class="belt">
+      <div class="belt-in">
+        <div class="belt-track">
+          <ul class="belt-list" aria-label="Skills">
+            <li>Python</li><li>SQL</li><li>LLMs</li><li>RAG</li><li>AI agents</li><li>Tool calling</li><li>LLM evaluation</li><li>Guardrails</li><li>Prompt engineering</li><li>MCP</li><li>LangChain</li><li>LangGraph</li><li>FastAPI</li><li>Next.js</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>pgvector</li><li>Vector databases</li><li>Multimodal AI</li><li>Computer vision</li><li>Dashboards</li><li>n8n</li><li>Docker</li>
+          </ul>
+          <ul class="belt-list" aria-hidden="true">
+            <li>Python</li><li>SQL</li><li>LLMs</li><li>RAG</li><li>AI agents</li><li>Tool calling</li><li>LLM evaluation</li><li>Guardrails</li><li>Prompt engineering</li><li>MCP</li><li>LangChain</li><li>LangGraph</li><li>FastAPI</li><li>Next.js</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>pgvector</li><li>Vector databases</li><li>Multimodal AI</li><li>Computer vision</li><li>Dashboards</li><li>n8n</li><li>Docker</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="machine" aria-hidden="true">
+        <span class="machine-label">LLM</span>
+        <svg class="brain" viewBox="0 0 100 78">
+          <path class="brain-shell" d="M14,50 C6,36 12,16 30,10 C40,3 56,2 66,6 C80,8 92,18 93,32 C95,42 90,50 82,52 C84,60 76,66 68,62 C62,66 52,66 46,60 C36,64 22,62 14,50 Z"/>
+          <path class="brain-fold" d="M50,6 C45,16 54,24 48,36"/>
+          <path class="brain-fold" d="M21,44 C33,40 47,43 62,40"/>
+          <path class="brain-fold" d="M30,14 C34,22 28,30 34,36"/>
+          <path class="brain-fold" d="M70,12 C66,22 76,28 72,38"/>
+          <path class="brain-fold" d="M80,30 C84,36 80,42 86,46"/>
+          <path class="brain-stem" d="M64,63 C64,68 66,72 70,76"/>
+          <g class="net">
+            <line x1="24" y1="30" x2="38" y2="22"/><line x1="38" y1="22" x2="52" y2="16"/><line x1="52" y1="16" x2="66" y2="20"/><line x1="66" y1="20" x2="80" y2="28"/>
+            <line x1="24" y1="30" x2="44" y2="32"/><line x1="38" y1="22" x2="44" y2="32"/><line x1="44" y1="32" x2="58" y2="30"/><line x1="52" y1="16" x2="58" y2="30"/>
+            <line x1="58" y1="30" x2="72" y2="36"/><line x1="66" y1="20" x2="72" y2="36"/><line x1="72" y1="36" x2="86" y2="40"/><line x1="80" y1="28" x2="86" y2="40"/>
+            <line x1="30" y1="48" x2="44" y2="32"/><line x1="30" y1="48" x2="50" y2="50"/><line x1="50" y1="50" x2="58" y2="30"/><line x1="50" y1="50" x2="66" y2="50"/><line x1="66" y1="50" x2="72" y2="36"/>
+          </g>
+          <g class="nodes">
+            <circle cx="24" cy="30" r="2" style="--d:0s"/><circle cx="38" cy="22" r="2" style="--d:.3s"/><circle cx="52" cy="16" r="2" style="--d:.6s"/><circle cx="66" cy="20" r="2" style="--d:.9s"/>
+            <circle cx="80" cy="28" r="2" style="--d:1.2s"/><circle cx="44" cy="32" r="2" style="--d:.45s"/><circle cx="58" cy="30" r="2" style="--d:.75s"/><circle cx="72" cy="36" r="2" style="--d:1.05s"/>
+            <circle cx="86" cy="40" r="2" style="--d:1.35s"/><circle cx="30" cy="48" r="2" style="--d:.15s"/><circle cx="50" cy="50" r="2" style="--d:.6s"/><circle cx="66" cy="50" r="2" style="--d:.9s"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="belt-out" aria-hidden="true">
+        <div class="belt-track">
+          <ul class="tok-list"><li>I</li><li> build</li><li> AI</li><li> assist</li><li>ants</li><li> that</li><li> call</li><li> tools</li><li>,</li><li> check</li><li> their</li><li> own</li><li> answers</li><li>,</li><li> and</li><li> ship</li><li> to</li><li> production</li><li>.</li></ul>
+          <ul class="tok-list"><li>I</li><li> build</li><li> AI</li><li> assist</li><li>ants</li><li> that</li><li> call</li><li> tools</li><li>,</li><li> check</li><li> their</li><li> own</li><li> answers</li><li>,</li><li> and</li><li> ship</li><li> to</li><li> production</li><li>.</li></ul>
+        </div>
+      </div>
+
+      <button type="button" class="belt-pause" aria-pressed="false" aria-label="Pause the moving skills">Pause</button>
+    </div>
+  </section>
+
+  <!-- ============ THE TRACE ============ -->
+  <section class="trace" id="work" aria-labelledby="trace-h">
+    <div class="trace-head">
+      <h2 id="trace-h">The work so far</h2>
+      <p>Newest first. Each bar is a stretch of my work, as long as it ran, with quiet months folded so this year gets the room. Tap a bar to go there. As you scroll, each step drops what I use there into the tool belt at the bottom of the screen.</p>
+    </div>
+
+    <div class="trace-chart">
+      <div class="trace-axis" aria-hidden="true">
+        <span class="ax" style="--x:0">2021</span>
+        <span class="ax ax-wide" style="--x:11.2">2023</span>
+        <span class="ax ax-wide" style="--x:22.4">2025</span>
+        <i class="fold" title="Quiet months folded"></i>
+        <span class="ax" style="--x:32">Jan 26</span>
+        <span class="ax ax-wide" style="--x:49">Apr</span>
+        <span class="ax" style="--x:66">Jul</span>
+        <span class="ax ax-wide" style="--x:83">Oct</span>
+        <span class="ax ax-end" style="--x:94.9">Now</span>
+      </div>
+
+      <ol class="trace-rows">
+        <li><a class="span is-running" href="#s-njdp" data-seg="0" style="--s:66;--w:28.9">
+          <span class="span-label"><b>AI Associate Engineer, NJ Design Park</b><small>July 2026 to now</small></span>
+          <span class="span-track"><span class="span-bar"><em>5 months, running</em></span></span>
+        </a></li>
+        <li><a class="span is-running" href="#s-now" data-seg="1" style="--s:75.9;--w:19">
+          <span class="span-label"><b>Now: AVA and the Software Factory</b><small>August 2026 to now</small></span>
+          <span class="span-track"><span class="span-bar"><em>running</em></span></span>
+        </a></li>
+        <li><a class="span is-running" href="#s-dash" data-seg="2" style="--s:54.7;--w:40.2">
+          <span class="span-label"><b>Dashboards and websites</b><small>May 2026 to now</small></span>
+          <span class="span-track"><span class="span-bar"><em>7 months, running</em></span></span>
+        </a></li>
+        <li><a class="span" href="#s-empowrd" data-seg="3" style="--s:49;--w:17">
+          <span class="span-label"><b>Junior AI Engineer, Empowrd.AI</b><small>April to June 2026</small></span>
+          <span class="span-track"><span class="span-bar"><em>3 months</em></span></span>
+        </a></li>
+        <li><a class="span" href="#s-first" data-seg="4" style="--s:43.1;--w:10.1">
+          <span class="span-label"><b>First AI projects</b><small>February to April 2026</small></span>
+          <span class="span-track"><span class="span-bar"><em>2 months</em></span></span>
+        </a></li>
+        <li><a class="span" href="#s-iiit" data-seg="5" style="--s:18.67;--w:0.93">
+          <span class="span-label"><b>Computer vision intern, IIIT Naya Raipur</b><small>May to June 2024</small></span>
+          <span class="span-track"><span class="span-bar"><em>2 months</em></span></span>
+        </a></li>
+        <li><a class="span" href="#s-btech" data-seg="6" style="--s:3.27;--w:21.4">
+          <span class="span-label"><b>B.Tech, CSVTU</b><small>2021 to 2025</small></span>
+          <span class="span-track"><span class="span-bar"><em>4 years</em></span></span>
+        </a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ THE STEPS ============ -->
+  <div class="steps">
+
+    <!-- Step 0 -->
+    <section class="step step-wide" id="s-njdp" data-seg="0" data-tools="TypeScript|Next.js|pgvector|Vercel AI SDK|OpenRouter|Claude|Gemini|Tool routing|LLM judge|Guardrails|Cost metering|Vitest" aria-labelledby="h-njdp">
+      <div class="step-aside">
+        <p class="step-when">July 2026 to now</p>
+        <h2 class="step-title" id="h-njdp">AI Associate Engineer</h2>
+        <p class="step-where">NJ Design Park, on We Build Trades Command HQ</p>
+      </div>
+      <div class="step-story">
+        <p>Command HQ is the platform We Build Trades, its staff and its 150+ client businesses work in. I built Ava, its AI assistant, as it runs today.</p>
+        <p>The first version was a single agent with about 20 tools. I replaced it with a pipeline of steps, and Ava now has four seats: one for clients, one for staff, one for leadership, and one that works the support desk.</p>
+        <dl class="facts">
+          <div><dt>Tools Ava can call</dt><dd>121 for staff, 156 for leadership</dd></div>
+          <div><dt>Automated tests I've written</dt><dd>6,200+</dd></div>
+          <div><dt>My commits in production</dt><dd>350+</dd></div>
+          <div><dt>Cost of one research turn</dt><dd>$0.125 down to $0.074 after my cost meter</dd></div>
+          <div><dt>Prompt-injection tries declined</dt><dd>10 of 10 in internal testing</dd></div>
+          <div><dt>Fact checks</dt><dd>Every 5 minutes, against live company records</dd></div>
+        </dl>
+        <p class="also-title">Also built here</p>
+        <ul class="story-list">
+          <li><b>Ticket Desk AI:</b> drafts a reply early, sends it late, and routes each ticket to the right team.</li>
+          <li><b>Team chat:</b> two-way Rocket.Chat, so the assistant answers where the team already talks.</li>
+          <li><b>Pictures and documents:</b> image generation with a vision fact-check, a photo finder, a PDF reader and PDF reports.</li>
+          <li><b>A security audit</b> I ran and fixed in three days: sign-in and two-step checks, file storage, and how the assistants treat outside text.</li>
+          <li><b>An activity log</b> of every save, with a test that fails if a new save isn't logged.</li>
+        </ul>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-ava">
+          <div class="seat-switch" role="tablist" aria-label="Which Ava seat">
+            <button type="button" role="tab" id="tab-client" aria-selected="true" aria-controls="ava-client">Client seat</button>
+            <button type="button" role="tab" id="tab-staff" aria-selected="false" aria-controls="ava-staff" tabindex="-1">Staff and leadership</button>
+          </div>
+
+          <div class="ava-run">
+            <button type="button" class="btn js-ava">Send a test question</button>
+            <p class="ava-log" aria-live="polite">Example question: "When is my next call?"</p>
+          </div>
+
+          <ol class="flow" id="ava-client" role="tabpanel" aria-labelledby="tab-client">
+            <li class="stage"><b>Gate</b><span>The seat comes from the user's profile, never from the request. Limits per minute, two at once, and a daily dollar cap.</span></li>
+            <li class="stage"><b>Eyes, only if a picture or PDF is attached</b><span>A small fast model writes one sentence on what it shows, and the text is checked for injection tricks.</span></li>
+            <li class="stage"><b>Pick</b><span>One call to a fast scoring model rates 20 data areas at once, under a hard 4-second stopwatch.</span></li>
+            <li class="stage"><b>Plan, in plain code</b><span>The top 3 areas plus the FAQ are always read. If the scorer fails, a backup model picks, then a word check.</span></li>
+            <li class="stage stage-par"><b>Read, all at once</b>
+              <div class="par">
+                <span>as the user</span><span>their access rules</span><span>a failed read says so</span>
+              </div>
+            </li>
+            <li class="stage"><b>Writer</b><span>Writes from the numbered findings, with the conversation fenced off. If it stalls for 8 seconds, a second writer starts; first word wins.</span></li>
+            <li class="stage"><b>Reply</b><span>Requests become draft cards. Nothing reaches the team until the user taps Confirm.</span></li>
+            <li class="stage"><b>After the reply</b><span>A judge marks the answer out of 5. Memory and cost are saved, and low marks go to a review queue.</span></li>
+          </ol>
+
+          <ol class="flow" id="ava-staff" role="tabpanel" aria-labelledby="tab-staff" hidden>
+            <li class="stage"><b>Small talk check</b><span>A fast model checks for plain chat. Only a certain social message skips the tools.</span></li>
+            <li class="stage"><b>Lane</b><span>Tools, or knowledge? Knowledge questions use vector and keyword search with an "is this enough" check.</span></li>
+            <li class="stage"><b>Pick the groups</b><span>The scoring model rates 13 tool groups (18 for leadership) by the kind of question.</span></li>
+            <li class="stage stage-par"><b>Pick the tools, per group</b>
+              <div class="par">
+                <span>one call per group</span><span>side by side</span><span>can re-pick twice</span>
+              </div>
+            </li>
+            <li class="stage"><b>Researcher</b><span>10 merged tools wrap 33 to 37 lookups, and a researcher model picks the parts. Identical calls share one result.</span></li>
+            <li class="stage"><b>Writer</b><span>Drafts the answer from everything that came back.</span></li>
+            <li class="stage"><b>After the reply</b><span>The team judge marks it, and a test keeps the leadership seat in step with staff.</span></li>
+          </ol>
+
+          <ul class="rails" aria-label="Running alongside">
+            <li>Cost meter with rate and daily dollar caps</li>
+            <li>Fact checker every 5 minutes</li>
+            <li>Tests on every change</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 1 -->
+    <section class="step" id="s-now" data-seg="1" data-tools="Codex|Security reviews|Cloud automation" aria-labelledby="h-now">
+      <div class="step-aside">
+        <p class="step-when">Today</p>
+        <h2 class="step-title" id="h-now">What I do now</h2>
+        <p class="step-where">NJ Design Park, and my own projects</p>
+      </div>
+      <div class="step-story">
+        <p>Most days I look after the four AI assistants in Command HQ. I:</p>
+        <ul class="story-list">
+          <li>review what they couldn't answer or got wrong, fix the cause, and add a test so it stays fixed;</li>
+          <li>build new abilities, like letting the leadership assistant answer questions across the whole business;</li>
+          <li>test changes against real questions before switching them on, and keep the version that measures better;</li>
+          <li>fix security issues and harden how the assistants handle outside text, links and files;</li>
+          <li>fix production errors and keep the connections to outside services working.</li>
+        </ul>
+        <p class="also-title">Building now</p>
+        <ul class="story-list">
+          <li><b>The Software Factory:</b> a cloud automation that runs twice a day. Claude finds and writes fixes for production errors, and Codex tests and security-checks them before release.</li>
+          <li><b>AVA:</b> my own app for money and job search.</li>
+        </ul>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-factory">
+          <p class="vis-cap">The Software Factory, twice a day.</p>
+          <ol class="loop">
+            <li>Errors from production</li>
+            <li>Claude finds the cause and writes the fix</li>
+            <li>Codex runs the tests and security checks</li>
+            <li>The fix is released</li>
+          </ol>
+          <button type="button" class="btn-line js-loop">Run it once</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 2 -->
+    <section class="step step-wide" id="s-dash" data-seg="2" data-tools="Tailwind|Supabase Realtime|Row-level security|Search Console API|GA4|Dashboards" aria-labelledby="h-dash">
+      <div class="step-aside">
+        <p class="step-when">May 2026 to now</p>
+        <h2 class="step-title" id="h-dash">Dashboards and websites</h2>
+        <p class="step-where">For live clients, at Empowrd.AI, NJ Design Park and on my own</p>
+      </div>
+      <div class="step-story">
+        <p>A lot of what I build is the screens people work in. These run in production on a platform with 150+ live client accounts, next to the sites and apps I've built for teams and for myself.</p>
+        <p>Each one is redrawn here with sample data, so no client data is shown. Tap the tabs, or swipe.</p>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-dash">
+          <div class="dash-tabs" role="tablist" aria-label="Dashboards and websites">
+            <button type="button" role="tab" id="dt-0" aria-controls="dp-0" aria-selected="true">Error tracking</button>
+            <button type="button" role="tab" id="dt-1" aria-controls="dp-1" aria-selected="false" tabindex="-1">AI cost</button>
+            <button type="button" role="tab" id="dt-2" aria-controls="dp-2" aria-selected="false" tabindex="-1">SEO workspace</button>
+            <button type="button" role="tab" id="dt-3" aria-controls="dp-3" aria-selected="false" tabindex="-1">Questionnaire</button>
+            <button type="button" role="tab" id="dt-4" aria-controls="dp-4" aria-selected="false" tabindex="-1">Website builder</button>
+            <button type="button" role="tab" id="dt-5" aria-controls="dp-5" aria-selected="false" tabindex="-1">Apps</button>
+          </div>
+
+          <div class="dash-panels">
+            <div class="dash-panel" id="dp-0" role="tabpanel" aria-labelledby="dt-0">
+              <div class="mini" aria-hidden="true">
+                <div class="mini-bar"><b>Issues</b><span class="pill">Live</span><span class="mini-btn">Copy top 10</span></div>
+                <ul class="issues">
+                  <li><i class="kind">Page crash</i><span>Board stops loading after an update</span><b>48</b></li>
+                  <li><i class="kind">Database</i><span>A save is refused without saying why</span><b>31</b></li>
+                  <li><i class="kind">Outside service</i><span>CRM link has expired</span><b>17</b></li>
+                  <li><i class="kind">Background job</i><span>Nightly sync runs long</span><b>6</b></li>
+                </ul>
+                <div class="kinds"><span>7 kinds</span><span>counted once</span><span>tied to person and page</span></div>
+              </div>
+              <p class="dash-cap">Error tracking. Every error is sorted into one of seven kinds, counted once, and tied to the person and page it hit. 44 background jobs report into it, and a test fails if a new one doesn't. One button copies the top ten for an AI coding assistant, with names and emails removed.</p>
             </div>
-            <div class="hero-image-container">
-                <img src="enhanced_profile.png" alt="Prakhar Chandrakar" class="profile-img">
+
+            <div class="dash-panel" id="dp-1" role="tabpanel" aria-labelledby="dt-1" hidden>
+              <div class="mini" aria-hidden="true">
+                <div class="mini-bar"><span class="pill pill-on">Client</span><span class="pill">Staff</span><span class="pill">Leadership</span><span class="pill">Other AI</span></div>
+                <div class="bars">
+                  <i style="--h:34"></i><i style="--h:52"></i><i style="--h:41"></i><i style="--h:66"></i><i style="--h:58"></i><i style="--h:72"></i><i style="--h:47"></i><i style="--h:80"></i><i style="--h:63"></i><i style="--h:55"></i><i style="--h:70"></i><i style="--h:44"></i><i style="--h:61"></i><i style="--h:76"></i>
+                </div>
+                <div class="allow"><span>Allowance left</span><div class="allow-bar"><i style="--v:38"></i></div><b>38%</b></div>
+              </div>
+              <p class="dash-cap">AI cost and usage. Cost, questions, speed and tokens for each assistant, from the provider's own prices, plus a box that warns before the key's allowance runs out. I found the "90-day" report was really three days because of a 1,000-row limit, and moved the sums into the database.</p>
             </div>
-        </section>
 
-        <!-- Interactive About & Tabs Landing Section -->
-        <section id="about" class="section-container reveal" style="padding-top: 10vh;">
-            <div class="landing-container">
-                <h1 class="landing-title">About Me</h1>
-                <p class="landing-summary">
-                    I am a dedicated AI Engineer and a recent B.Tech Computer Science (Artificial Intelligence) graduate from CSVTU. I specialize in building end-to-end Machine Learning pipelines, orchestrating Large Language Models (LLMs), and deploying robust, intelligent web applications using Python and FastAPI. I am deeply passionate about bridging the gap between raw data and actionable AI solutions, actively seeking full-time opportunities to bring my technical expertise to a cutting-edge team.
-                </p>
-
-                <!-- Tabs -->
-                <div class="tab-header">
-                    <button class="tab-btn active" onclick="switchTab(event, 'skills')">Skills</button>
-                    <button class="tab-btn" onclick="switchTab(event, 'experience')">Experience</button>
-                    <button class="tab-btn" onclick="switchTab(event, 'education')">Education</button>
-                </div>
-
-                <!-- Tab Contents -->
-                <div class="tab-content-container">
-                    <!-- Skills -->
-                    <div id="skills" class="tab-panel active">
-                        <div class="skill-group">
-                            <h4 class="skill-title">Programming</h4>
-                            <p class="skill-list">Python, C++, SQL, HTML/CSS</p>
-                        </div>
-                        <div class="skill-group">
-                            <h4 class="skill-title">AI/ML Frameworks</h4>
-                            <p class="skill-list">YOLOv8, OpenCV, LangChain, NumPy, Pandas, Scikit-learn, LangGraph</p>
-                        </div>
-                        <div class="skill-group">
-                            <h4 class="skill-title">Tools & Platforms</h4>
-                            <p class="skill-list">Git/GitHub, FastAPI, Streamlit, React, PostgreSQL, Groq API, Gemini API</p>
-                        </div>
-                        <div class="skill-group">
-                            <h4 class="skill-title">Certifications</h4>
-                            <p class="skill-list">High Performance Scientific Computing (NPTEL), Data Structures & Algorithms</p>
-                        </div>
-                    </div>
-
-                    <!-- Experience -->
-                    <div id="experience" class="tab-panel">
-                        <div class="experience-group">
-                            <h4 class="experience-title">Computer Vision Research Intern</h4>
-                            <span class="experience-date">May 2024 – Jun 2024 | IIIT, Naya Raipur</span>
-                            <ul class="experience-list">
-                                <li>Achieved 93% detection accuracy by engineering and training a custom YOLOv8 model, curating and annotating a massive dataset of over 20,000 images.</li>
-                                <li>Gained expertise in OpenCV for real-time video processing, optimizing frame capture parameters for low-latency inference.</li>
-                                <li>Developed proficiency in constructing robust Python pipelines by integrating face_recognition, NumPy, and Pyttsx3.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Education -->
-                    <div id="education" class="tab-panel">
-                        <div class="education-group">
-                            <h4 class="education-title">B.Tech in Computer Science (AI)</h4>
-                            <span class="education-date">2021 – 2025 | CSVTU</span>
-                            <p class="education-detail">CPI: 7.14</p>
-                        </div>
-                        <div class="education-group" style="margin-top: 1.5rem;">
-                            <h4 class="education-title">Class 12th - CBSE Science</h4>
-                            <span class="education-date">2020 – 2021 | Krishna Public School</span>
-                            <p class="education-detail">Score: 82.00%</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="dash-panel" id="dp-2" role="tabpanel" aria-labelledby="dt-2" hidden>
+              <div class="mini mini-seo" aria-hidden="true">
+                <div class="ring" style="--v:72"><b>72</b><span>score</span></div>
+                <ul class="pillars"><li>Technical</li><li>Content</li><li>Authority</li><li>Experience</li></ul>
+                <ul class="tools11"><li>Overview</li><li>Rankings</li><li>AI engines</li><li>Opportunities</li><li>Site audit</li><li>Page indexing</li><li>Traffic</li><li>Reports</li><li>Backlinks</li><li>Local</li><li>Settings</li></ul>
+              </div>
+              <p class="dash-cap">SEO workspace. Eleven tools for each client, from rankings and AI engines to site audit, page indexing, backlinks and local results. Fed by nightly Search Console and GA4 syncs and weekly ranking checks, all under a monthly spending cap.</p>
             </div>
-        </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="reveal section-container">
-            <h2 class="section-title">Featured Projects <span style="font-size: 1rem; font-weight: 300; opacity: 0.7;">(Click cards to expand)</span></h2>
-            <div class="projects-grid">
-                
-                <!-- Project 1 -->
-                <div class="glass-card project-card" onclick="this.classList.toggle('expanded')">
-                    <div class="card-header" style="align-items: center;">
-                        <h3 style="margin-bottom: 0;">Ai-Chat-Based-Database-Manager</h3>
-                        <a href="https://github.com/prakhar383/Ai-Chat-Based-Database-Manager" target="_blank" onclick="event.stopPropagation()" class="project-git-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                    </div>
-                    <div class="tech-tags">
-                        <span>Python</span><span>FastAPI</span><span>React</span><span>LangGraph</span><span>PostgreSQL</span>
-                    </div>
-                    <ul>
-                        <li>Developed an AI-powered Life Sciences CRM module for logging healthcare professional (HCP) interactions autonomously via natural language chat.</li>
-                        <li>Built a React split-screen UI integrated with an asynchronous FastAPI backend and a stateful LangGraph agent.</li>
-                    </ul>
-                    <div class="project-details">
-                        <hr style="margin: 1rem 0; border-color: var(--glass-border);">
-                        <h4>What it does:</h4>
-                        <p style="font-size: 0.95rem; margin-bottom: 0.5rem; opacity: 0.8;">A specialized application for Life Sciences field reps to log meeting details. It uses a conversational AI agent (LangGraph + Llama) to extract structured data from raw chat input directly into a PostgreSQL database.</p>
-                        <h4>Architecture Overview:</h4>
-                        <p style="font-size: 0.95rem; opacity: 0.8;">Driven by a ReAct agent architecture powered by Groq's Llama models. It features a dual-pane entry system supporting both manual forms and autonomous chat-based data extraction.</p>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="glass-card project-card" onclick="this.classList.toggle('expanded')">
-                    <div class="card-header" style="align-items: center;">
-                        <h3 style="margin-bottom: 0;">AI Resume Architect</h3>
-                        <a href="https://github.com/prakhar383/AI-JD-Analyzer-and-Resume-Maker" target="_blank" onclick="event.stopPropagation()" class="project-git-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                    </div>
-                    <div class="tech-tags">
-                        <span>Python</span><span>FastAPI</span><span>Groq</span><span>React</span><span>Tailwind</span>
-                    </div>
-                    <ul>
-                        <li>Engineered a full-stack platform autonomously analyzing job descriptions and GitHub repositories to generate ultra-compressed ATS LaTeX resumes.</li>
-                        <li>Implemented complex multi-agent orchestration for dynamic spacing and 1-page constraints.</li>
-                    </ul>
-                    <div class="project-details">
-                        <hr style="margin: 1rem 0; border-color: var(--glass-border);">
-                        <h4>What it does:</h4>
-                        <p style="font-size: 0.95rem; margin-bottom: 0.5rem; opacity: 0.8;">An enterprise-grade conversion engine for applicants navigating automated resume screeners. Natively strips noisy data and injects high-confidence keywords.</p>
-                        <h4>Architecture Overview:</h4>
-                        <p style="font-size: 0.95rem; opacity: 0.8;">Employs 5 synchronous AI Agents (JD Extractors, Repo Aggregators, Pruners, Scorers) inside an async FastAPI Python backbone to dynamically select and inject optimal JSON payloads straight into a live LaTeX .tex compiler.</p>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="glass-card project-card" onclick="this.classList.toggle('expanded')">
-                    <div class="card-header" style="align-items: center;">
-                        <h3 style="margin-bottom: 0;">FlagEngine Content System</h3>
-                        <a href="https://github.com/prakhar383/Content-Monitoring-Flagging-System" target="_blank" onclick="event.stopPropagation()" class="project-git-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                    </div>
-                    <div class="tech-tags">
-                        <span>Python</span><span>Django</span><span>Django REST</span><span>JWT</span>
-                    </div>
-                    <ul>
-                        <li>Architected a secure, authenticated REST API tracking content monitoring flags and algorithmic scoring algorithms for PR moderation.</li>
-                        <li>Built an intelligent Suppression State Machine utilizing Clean Architecture patterns.</li>
-                    </ul>
-                    <div class="project-details">
-                        <hr style="margin: 1rem 0; border-color: var(--glass-border);">
-                        <h4>What it does:</h4>
-                        <p style="font-size: 0.95rem; margin-bottom: 0.5rem; opacity: 0.8;">A scalable moderation system processing wild data streams. It reads high-volume content, evaluating algorithmic relevance against predefined PR keywords.</p>
-                        <h4>Architecture Overview:</h4>
-                        <p style="font-size: 0.95rem; opacity: 0.8;">Features an intelligent caching loop—if human handlers mark items "irrelevant," future endpoint queries suppress it locally. Employs comprehensive JWT protection enforcing structural pagination across decoupled logic trees.</p>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="glass-card project-card" onclick="this.classList.toggle('expanded')">
-                    <div class="card-header" style="align-items: center;">
-                        <h3 style="margin-bottom: 0;">MOM Generator</h3>
-                        <a href="https://github.com/prakhar383/Minutes-of-Meeting-Generator." target="_blank" onclick="event.stopPropagation()" class="project-git-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                    </div>
-                    <div class="tech-tags">
-                        <span>Python</span><span>FastAPI</span><span>Deepgram</span><span>Groq</span>
-                    </div>
-                    <ul>
-                        <li>Built a scalable FastAPI backend processing multimedia uploads, transcribing highly accurate audio maps via Deepgram's Nova-2 model.</li>
-                        <li>Generated professionally structured Minutes of Meeting (MOM).</li>
-                    </ul>
-                    <div class="project-details">
-                        <hr style="margin: 1rem 0; border-color: var(--glass-border);">
-                        <h4>What it does:</h4>
-                        <p style="font-size: 0.95rem; margin-bottom: 0.5rem; opacity: 0.8;">Instantly scales raw A/V recordings from corporate meetings into highly-compressed, structured text maps pulling out final decisions and actionable duties.</p>
-                        <h4>Architecture Overview:</h4>
-                        <p style="font-size: 0.95rem; opacity: 0.8;">Streams media blobs natively into Deepgram NLP cloud frameworks. The output string gets injected specifically into LLaMA 3.1 generating editable HTML views and rendering standard PDF downloads dynamically.</p>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="glass-card project-card" onclick="this.classList.toggle('expanded')">
-                    <div class="card-header" style="align-items: center;">
-                        <h3 style="margin-bottom: 0;">Conversational AI Chatbot</h3>
-                        <a href="https://github.com/prakhar383/chatbot-using-api" target="_blank" onclick="event.stopPropagation()" class="project-git-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.02c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A4.8 4.8 0 0 0 8 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                    </div>
-                    <div class="tech-tags">
-                        <span>Python</span><span>Streamlit</span><span>LangChain</span><span>Gemini API</span>
-                    </div>
-                    <ul>
-                        <li>Developed an interactive web dashboard chatbot natively hooking the Google Gemini framework.</li>
-                        <li>Retained persistent session memory enabling natural language context resolution.</li>
-                    </ul>
-                    <div class="project-details">
-                        <hr style="margin: 1rem 0; border-color: var(--glass-border);">
-                        <h4>What it does:</h4>
-                        <p style="font-size: 0.95rem; margin-bottom: 0.5rem; opacity: 0.8;">Provides automated intelligence assistance in a user-friendly conversational block. Acts as a memory-aware chat client.</p>
-                        <h4>Architecture Overview:</h4>
-                        <p style="font-size: 0.95rem; opacity: 0.8;">Sits over Streamlit UI bridging LangChain frameworks dynamically with Google Gemini Pro and Flash variants. Cloud-deployment ready utilizing localized .env abstraction layers.</p>
-                    </div>
-                </div>
-
+            <div class="dash-panel" id="dp-3" role="tabpanel" aria-labelledby="dt-3" hidden>
+              <div class="mini" aria-hidden="true">
+                <div class="mini-bar"><span class="pill pill-on">Billing</span><span class="pill">Websites</span><span class="pill">Ads</span><span class="pill">Support</span><span class="pill">+13</span></div>
+                <ul class="qs">
+                  <li><span>When does my card get charged each month?</span><i>Keep</i><i>Rewrite</i><i>Send on</i></li>
+                  <li><span>Can I pause my plan for a month?</span><i>Keep</i><i>Rewrite</i><i>Send on</i></li>
+                  <li><span>Why did my invoice change?</span><i>Keep</i><i>Rewrite</i><i>Send on</i></li>
+                </ul>
+              </div>
+              <p class="dash-cap">Questionnaire. 559 questions that clients and staff ask, each filed under the department that should answer it, 17 departments in all, with a drafted answer to keep, rewrite or send on.</p>
             </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="reveal section-container" style="margin-bottom: 2rem;">
-            <div class="contact-split">
-                <!-- Left Side -->
-                <div class="contact-left">
-                    <h2 class="contact-title">Contact Me</h2>
-                    
-                    <div class="contact-item">
-                        <i data-lucide="send" class="contact-icon"></i>
-                        <span>prakhar3823@gmail.com</span>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <i data-lucide="phone" class="contact-icon"></i>
-                        <span>+91 9406052751</span>
-                    </div>
-                    
-                    <br>
-
-                    <a href="resume.pdf" class="btn-primary" download="Prakhar_Chandrakar_Resume.pdf">Download Cv/Resume</a>
-                </div>
-
-                <!-- Right Side -->
-                <div class="contact-right">
-                    <form id="contact-form" class="contact-form">
-                        <!-- FormSubmit invisible config -->
-                        <input type="hidden" name="_subject" value="New Message from Portfolio!">
-                        <input type="hidden" name="_captcha" value="false">
-                        
-                        <!-- Inputs -->
-                        <input type="text" name="name" placeholder="Your Name" required>
-                        <input type="email" name="email" placeholder="Your Email" required>
-                        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
-                        
-                        <button type="submit" id="submit-btn" class="btn-primary">Submit</button>
-                        <div id="form-status" style="margin-top: 1rem; font-weight: 600; display: none;"></div>
-                    </form>
-                </div>
+            <div class="dash-panel" id="dp-4" role="tabpanel" aria-labelledby="dt-4" hidden>
+              <div class="mini mini-builder" aria-hidden="true">
+                <ul class="sections"><li class="done">Hero</li><li class="done">Services</li><li class="busy">Reviews</li><li>Contact</li></ul>
+                <div class="page"><i class="p-hero"></i><i></i><i class="p-busy"></i><i></i></div>
+              </div>
+              <p class="dash-cap">Website builder, company work. Staff pick a template, the AI writes each section from the client's onboarding answers, and a visual editor handles sections, colours, images, video and drag-and-drop. Also: the template library clients pick from, ranked by their trade, and the first Next.js version of the We Build Trades site.</p>
             </div>
-        </section>
-    </main>
 
-    <footer>
-        <p>Copyright © Prakhar Chandrakar <span style="color: var(--accent-1);">❤</span></p>
-    </footer>
+            <div class="dash-panel" id="dp-5" role="tabpanel" aria-labelledby="dt-5" hidden>
+              <div class="mini mini-apps" aria-hidden="true">
+                <div class="scr"><p>Owner</p><div class="tables"><i class="busy"></i><i></i><i class="busy"></i><i></i><i></i><i class="busy"></i></div></div>
+                <div class="scr"><p>Waiter</p><ul><li>Table 3: 2 dosa</li><li>Table 6: thali</li></ul></div>
+                <div class="scr"><p>Kitchen</p><ul><li class="new">Table 3: 2 dosa</li><li>Table 1: chai</li></ul></div>
+              </div>
+              <p class="dash-cap">Apps. A restaurant ordering and billing app with owner, waiter and kitchen screens that update live, a drag-and-drop floor plan and printable GST bills. AVA's money side, which reads bank payment emails into a spending tracker. And the Empowrd sales dashboard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
-    <script>
-      lucide.createIcons();
-    </script>
+    <!-- Step 3 -->
+    <section class="step" id="s-empowrd" data-seg="3" data-tools="LangChain|RAG|Vector databases|MCP|n8n|OpenAI|Anthropic|Supabase" aria-labelledby="h-empowrd">
+      <div class="step-aside">
+        <p class="step-when">April to June 2026</p>
+        <h2 class="step-title" id="h-empowrd">Junior AI Engineer</h2>
+        <p class="step-where">Empowrd.AI, remote</p>
+      </div>
+      <div class="step-story">
+        <p>My first AI job. What I built there:</p>
+        <ul class="story-list">
+          <li>RAG systems with several agents working together, on LangChain, LangGraph and vector databases.</li>
+          <li>A Python MCP server that gave those agents Google Workspace, Slack and Asana through one connection.</li>
+          <li>A sales-intelligence dashboard that merges a client's Gmail, Slack and WhatsApp history into one feed and keeps an AI-written CRM profile up to date, changing only what each new message adds.</li>
+          <li>FastAPI and Supabase backends, n8n automations across OpenAI, Anthropic and Groq, and Python document tools for HR and legal work.</li>
+        </ul>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-merge">
+          <p class="vis-cap">Example run of the sales-intelligence dashboard. Sample messages, no client data.</p>
+          <div class="merge">
+            <ul class="lanes">
+              <li class="lane" data-lane="0"><span>Gmail</span><i></i></li>
+              <li class="lane" data-lane="1"><span>Slack</span><i></i></li>
+              <li class="lane" data-lane="2"><span>WhatsApp</span><i></i></li>
+            </ul>
+            <div class="feed">
+              <p class="mini-title">One feed</p>
+              <ol class="js-feed"><li><span>Gmail</span>Thanks for the demo, sharing it with the team.</li></ol>
+            </div>
+            <div class="profile">
+              <p class="mini-title">Client profile, kept by the AI</p>
+              <dl>
+                <div data-field="timeline"><dt>Timeline</dt><dd>Not set</dd></div>
+                <div data-field="decider"><dt>Who decides</dt><dd>The CTO</dd></div>
+                <div data-field="budget"><dt>Budget</dt><dd>Waiting on approval</dd></div>
+              </dl>
+              <p class="profile-change js-change" aria-live="polite">Nothing changed yet.</p>
+            </div>
+          </div>
+          <button type="button" class="btn-line js-merge">Bring in a new message</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 4 -->
+    <section class="step" id="s-first" data-seg="4" data-tools="FastAPI|React|LangGraph|Groq|Django REST|PostgreSQL" aria-labelledby="h-first">
+      <div class="step-aside">
+        <p class="step-when">February to April 2026</p>
+        <h2 class="step-title" id="h-first">First AI projects</h2>
+        <p class="step-where">On my own, public on GitHub</p>
+      </div>
+      <div class="step-story">
+        <p>Small projects built before my first AI job, each one a piece of what I do now.</p>
+        <ul class="story-list">
+          <li><b>A résumé maker.</b> Paste a job description and a chain of LLM steps picks the three GitHub projects that fit it best, estimates a match score with missing keywords, and fills a one-page LaTeX résumé template.</li>
+          <li><b>A CRM chat agent.</b> A LangGraph agent turns plain chat about sales-rep meetings into PostgreSQL records, and finds or edits them when asked.</li>
+          <li><b>A content monitoring API.</b> Django REST. It scores keyword matches in articles by where they appear and hides a flag marked irrelevant until the article changes. JWT login, pagination and 21 tests.</li>
+        </ul>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-crm">
+          <p class="vis-cap">Example run of the CRM chat agent.</p>
+          <p class="bubble">Met Dr. Mehta today about the new inhaler. She wants samples. Follow up next Friday.</p>
+          <button type="button" class="btn-line js-crm">Send to the agent</button>
+          <div class="db" aria-live="polite">
+            <div class="db-row db-head"><span>Doctor</span><span>Topic</span><span>Next step</span></div>
+            <div class="db-row js-crm-row"><span>Dr. Mehta</span><span>New inhaler, samples</span><span>Follow up Friday</span></div>
+          </div>
+          <p class="vis-note js-crm-note">The table is empty until the agent saves something.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 5 -->
+    <section class="step" id="s-iiit" data-seg="5" data-tools="YOLOv8|OpenCV|NumPy|face_recognition" aria-labelledby="h-iiit">
+      <div class="step-aside">
+        <p class="step-when">May to June 2024</p>
+        <h2 class="step-title" id="h-iiit">Computer vision research intern</h2>
+        <p class="step-where">IIIT Naya Raipur</p>
+      </div>
+      <div class="step-story">
+        <p>My first real model. I collected and labelled a dataset of over 20,000 images and trained a custom YOLOv8 detector on it, reaching 93% detection accuracy.</p>
+        <p>I also worked with OpenCV on live video, tuning frame capture so detection kept up, and joined the pieces into Python pipelines with face_recognition, NumPy and pyttsx3.</p>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-data" data-progress>
+          <p class="vis-cap">Scroll to label the dataset. Each square is 50 images.</p>
+          <div class="grid-wrap" aria-hidden="true">
+            <div class="grid-base"></div>
+            <div class="grid-fill"></div>
+            <div class="grid-row"></div>
+          </div>
+          <p class="data-count"><b class="js-images">0</b> of 20,000 images labelled</p>
+          <div class="acc">
+            <span>Detection accuracy</span>
+            <div class="acc-bar"><i></i></div>
+            <b class="js-acc">0%</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 6 -->
+    <section class="step" id="s-btech" data-seg="6" data-tools="Python|C++|SQL|Data structures" aria-labelledby="h-btech">
+      <div class="step-aside">
+        <p class="step-when">2021 to 2025</p>
+        <h2 class="step-title" id="h-btech">B.Tech, Computer Science (AI)</h2>
+        <p class="step-where">Chhattisgarh Swami Vivekananda Technical University, Bhilai</p>
+      </div>
+      <div class="step-story">
+        <p>Where it started. Four years of computer science with a major in artificial intelligence, finished with a CPI of 7.14.</p>
+        <p>Along the way I picked up two certificates: High Performance Scientific Computing from NPTEL (2025), and Data Structures and Algorithms from Learn and Build (2023).</p>
+      </div>
+      <div class="step-visual">
+        <div class="vis vis-load">
+          <p class="vis-cap">Where the tool belt started: the first four skills, from college.</p>
+          <ul class="load-chips">
+            <li>Python</li><li>C++</li><li>SQL</li><li>Data structures</li>
+          </ul>
+          <div class="load-arrow" aria-hidden="true"></div>
+          <div class="certs">
+            <div class="cert"><b>High Performance Scientific Computing</b><span>NPTEL, 2025</span></div>
+            <div class="cert"><b>Data Structures and Algorithms</b><span>Learn and Build, 2023</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="projects" id="projects" aria-labelledby="projects-h">
+    <div class="sec-head">
+      <h2 id="projects-h">Projects</h2>
+      <p>The five I'd show first. <span class="only-phone">Swipe sideways for more.</span></p>
+    </div>
+    <div class="cards">
+      <article class="card card-lead">
+        <h3>AVA</h3>
+        <p class="card-kind">My own app, private repo</p>
+        <p>It reads my bank payment emails into a spending tracker, and its career section pulls AI engineering jobs from about a dozen sources, ranks them for fit, drafts applications from my real details for me to check, and tracks replies from my job inbox.</p>
+        <p class="card-stack">Next.js, Supabase, a Python worker on GitHub Actions, a Chrome extension</p>
+        <p class="card-state">Money side live. Job search built and tested (334 tests), not live yet.</p>
+      </article>
+      <article class="card">
+        <h3>AI Website Builder</h3>
+        <p class="card-kind">Company work at We Build Trades</p>
+        <p>Staff pick a template, the AI writes each section from the client's onboarding answers, and a visual editor handles section swaps, colours, images, video and drag-and-drop. I started it and wrote most of it.</p>
+        <p class="card-stack">Next.js, TypeScript, Supabase, OpenRouter</p>
+      </article>
+      <article class="card">
+        <h3>Restaurant billing app</h3>
+        <p class="card-kind">Web app, private repo</p>
+        <p>Ordering and billing with separate owner, waiter and kitchen screens that update live: a drag-and-drop floor plan, menu photos, GST and printable bills.</p>
+        <p class="card-stack">Next.js, Supabase Realtime</p>
+      </article>
+      <article class="card">
+        <h3>JD analyser and résumé maker</h3>
+        <p class="card-kind">Public on GitHub</p>
+        <p>Paste a job description and a chain of Groq prompts picks the three GitHub projects that fit it best, estimates a match score with missing keywords, and fills a one-page LaTeX résumé template.</p>
+        <p class="card-stack">Python, FastAPI, React</p>
+        <a class="card-link" href="https://github.com/prakhar383/AI-JD-Analyser-and-Resume-Maker" target="_blank" rel="noopener">View the code on GitHub</a>
+      </article>
+      <article class="card">
+        <h3>CRM chat agent</h3>
+        <p class="card-kind">Public on GitHub</p>
+        <p>A React and FastAPI app where a LangGraph agent turns plain chat about sales-rep meetings into PostgreSQL records, and finds or edits them when asked.</p>
+        <p class="card-stack">React, FastAPI, LangGraph, PostgreSQL</p>
+        <a class="card-link" href="https://github.com/prakhar383/Ai-Chat-Based-Database-Manager" target="_blank" rel="noopener">View the code on GitHub</a>
+      </article>
+    </div>
+
+    <div class="also">
+      <h3>Also built</h3>
+      <ul>
+        <li><a href="https://github.com/prakhar383/Content-Monitoring-Flagging-System" target="_blank" rel="noopener">Content monitoring API</a>: a Django REST API that scores keyword matches in articles by where they appear, with JWT login and 21 tests.</li>
+        <li><a href="https://github.com/prakhar383/Prakhar-Claude-skills" target="_blank" rel="noopener">Claude Code skills</a>: four add-ons, including plain-English explainers, flow diagram pages and a dev-server session recorder.</li>
+        <li>Commentor, company work: a small Next.js tool for marking up screenshots with numbered pins, boxes and arrows, then copying the image and a matching prompt into Claude Code.</li>
+        <li><a href="https://github.com/prakhar383/RAG-Based-chat-sales-agent" target="_blank" rel="noopener">Sales chat agent</a>: a Flask agent that answers from a fact sheet and uses Groq tool calls to collect a visitor's details once they want to sign up.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FOR CLIENTS ============ -->
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="sec-head">
+      <h2 id="services-h">Need something built?</h2>
+      <p>I build three kinds of things for businesses. Each one has a working example further up this page.</p>
+    </div>
+    <div class="offers">
+      <article class="offer">
+        <h3>AI assistants</h3>
+        <p>A chat assistant that answers from your business's own data and can take actions, with checks that stop it making things up and a confirm step before it changes anything.</p>
+        <a href="#s-njdp">See Ava, the assistant I built</a>
+      </article>
+      <article class="offer">
+        <h3>Automations</h3>
+        <p>Workflows that move information between your email, sheets, CRM and team chat on their own, so nobody copies and pastes.</p>
+        <a href="#s-empowrd">See the automations at Empowrd.AI</a>
+      </article>
+      <article class="offer">
+        <h3>Web apps and dashboards</h3>
+        <p>Apps with logins, roles and live updates, and the dashboards to run a business from.</p>
+        <a href="#s-dash">See the dashboards and apps</a>
+      </article>
+    </div>
+    <a class="btn btn-big" href="#contact" data-topic="A project">Get in touch</a>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="sec-head">
+      <h2 id="contact-h">Get in touch</h2>
+      <p>Hiring, a project, or a question. Send a message here and it lands in my inbox.</p>
+      <ul class="links">
+        <li><a href="mailto:prakhar3823@gmail.com">prakhar3823@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/prakhar-chandrakar-2405b93b3/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/prakhar383" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="resume.pdf" download="Prakhar_Chandrakar_Resume.pdf">Download résumé (PDF)</a></li>
+      </ul>
+    </div>
+    <form class="form" id="contact-form" novalidate>
+      <input type="hidden" name="_subject" value="New message from your portfolio">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+      <label>What's it about?
+        <select name="topic" id="topic">
+          <option>Hiring</option>
+          <option>A project</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn btn-big" id="submit-btn">Send message</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Prakhar Chandrakar, 2026</p>
+  <a href="#top">Back to the top</a>
+</footer>
+
+<!-- Tool belt: fills as the story reaches each skill -->
+<div class="toolbelt" id="toolbelt" role="region" aria-label="Tools loaded so far">
+  <button type="button" class="tb-toggle" id="tb-toggle" aria-expanded="false" aria-controls="tb-sheet">
+    <span class="tb-name">Tools loaded</span>
+    <b class="tb-count" id="tb-count">0</b>
+    <span class="tb-last" id="tb-last" aria-hidden="true"></span>
+  </button>
+  <div class="tb-sheet" id="tb-sheet" hidden>
+    <ul id="tb-list"></ul>
+  </div>
+</div>
 </body>
 </html>
